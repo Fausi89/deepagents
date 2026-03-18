@@ -3,6 +3,11 @@
   "python.analysis.include": [
     "libs/**"
   ],
+  "python.analysis.extraPaths": [
+    "libs/deepagents",
+    "libs/cli",
+    "libs/acp"
+  ],
   "python.analysis.exclude": [
     "**/node_modules",
     "**/__pycache__",
